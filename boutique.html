@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique — SoleStep</title>
+  <meta name="description" content="Toutes les sneakers SoleStep : filtrez par marque, catégorie, prix et pointure.">
+  <meta name="theme-color" content="#b8915c">
+  <link rel="icon" type="image/svg+xml" href="images/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/boutique.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__msg"><i class="fa-solid fa-truck-fast"></i> Livraison offerte dès 100 € d'achat</p>
+      <ul class="topbar__list">
+        <li><a href="contact.html#livraison">Livraison &amp; retours</a></li>
+        <li><a href="contact.html#faq">FAQ</a></li>
+        <li><a href="contact.html">Nous contacter</a></li>
+      </ul>
+    </div>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <button class="hamburger" type="button" data-open="nav" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="hamburger__box" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <a class="logo" href="index.html">
+        <span class="logo__mark" aria-hidden="true"><i class="fa-solid fa-shoe-prints"></i></span>
+        <span class="logo__text">Sole<span>Step</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link" href="index.html">Accueil</a></li>
+          <li><a class="main-nav__link is-active" href="boutique.html" aria-current="page">Boutique</a></li>
+          <li><a class="main-nav__link" href="nouveautes.html">Nouveautés</a></li>
+          <li><a class="main-nav__link" href="collections.html">Collections</a></li>
+          <li><a class="main-nav__link" href="contact.html">À propos / Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button class="icon-btn" type="button" aria-label="Rechercher"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button class="icon-btn" type="button" data-open="favoris" aria-label="Favoris">
+          <i class="fa-regular fa-heart"></i><span class="badge-count" id="favCount" hidden>0</span>
+        </button>
+        <button class="icon-btn" type="button" data-open="cart" aria-label="Panier">
+          <i class="fa-solid fa-bag-shopping"></i><span class="badge-count" id="cartCount" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="mobile-nav__head">
+      <a class="logo" href="index.html"><span class="logo__mark"><i class="fa-solid fa-shoe-prints"></i></span><span class="logo__text">Sole<span>Step</span></span></a>
+      <button class="mobile-nav__close" type="button" data-close aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="mobile-nav__links">
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html" class="is-active">Boutique</a>
+      <a href="nouveautes.html">Nouveautés</a>
+      <a href="collections.html">Collections</a>
+      <a href="contact.html">À propos / Contact</a>
+    </nav>
+  </div>
+
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <ol class="breadcrumb__list">
+            <li><a href="index.html">Accueil</a></li>
+            <li><span aria-current="page">Boutique</span></li>
+          </ol>
+        </nav>
+        <div class="page-hero__inner">
+          <div>
+            <span class="eyebrow">Toutes les paires</span>
+            <h1>La <em>boutique</em></h1>
+            <p>Une sélection volontairement courte : chaque modèle est choisi pour sa ligne, ses matières et son confort.</p>
+          </div>
+          <p class="page-hero__note"><i class="fa-solid fa-circle-info"></i> Stock mis à jour manuellement — contactez-nous en cas de doute.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shop">
+      <div class="container">
+        <div class="shop__toolbar">
+          <p class="shop__count"><strong id="resultCount">0</strong> <span id="resultLabel">produits</span></p>
+          <div class="shop__actions">
+            <button class="btn btn--ghost btn--sm filters-toggle" type="button" data-filters-open aria-controls="filtersPanel" aria-expanded="false">
+              <i class="fa-solid fa-sliders"></i> Filtres
+            </button>
+            <label class="shop__sort">
+              <span class="sr-only">Trier</span>
+              <select id="sortSelect">
+                <option value="default">Tri : sélection</option>
+                <option value="price-asc">Prix croissant</option>
+                <option value="price-desc">Prix décroissant</option>
+                <option value="rating">Meilleures notes</option>
+                <option value="new">Nouveautés</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="shop__layout">
+          <aside class="filters" id="filtersPanel" aria-labelledby="filtersTitle">
+            <div class="filters__bar">
+              <h2 class="filters__title" id="filtersTitle"><i class="fa-solid fa-sliders"></i> Filtres</h2>
+              <button class="filters__reset" type="button" data-reset-filters>Réinitialiser</button>
+              <button class="filters__close" type="button" data-close aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="filters__body">
+              <div class="filter">
+                <label class="filter__search">
+                  <span class="sr-only">Rechercher</span>
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                  <input type="search" id="shopSearch" placeholder="Rechercher un modèle…" autocomplete="off">
+                </label>
+              </div>
+              <details class="filter" open>
+                <summary class="filter__head">Marque <i class="fa-solid fa-chevron-down"></i></summary>
+                <div class="filter__body" data-filter-body="brand"></div>
+              </details>
+              <details class="filter" open>
+                <summary class="filter__head">Catégorie <i class="fa-solid fa-chevron-down"></i></summary>
+                <div class="filter__body" data-filter-body="category"></div>
+              </details>
+              <details class="filter" open>
+                <summary class="filter__head">Pour qui <i class="fa-solid fa-chevron-down"></i></summary>
+                <div class="filter__body" data-filter-body="gender"></div>
+              </details>
+              <details class="filter" open>
+                <summary class="filter__head">Prix <i class="fa-solid fa-chevron-down"></i></summary>
+                <div class="filter__body">
+                  <div class="price-range">
+                    <div class="price-range__values"><span id="priceMinLabel">0 €</span><span id="priceMaxLabel">200 €</span></div>
+                    <div class="price-range__sliders">
+                      <input type="range" id="priceMin" min="0" max="200" step="5" value="0" aria-label="Prix minimum">
+                      <input type="range" id="priceMax" min="0" max="200" step="5" value="200" aria-label="Prix maximum">
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="filter" open>
+                <summary class="filter__head">Pointure <i class="fa-solid fa-chevron-down"></i></summary>
+                <div class="filter__body"><div class="size-options" data-filter-body="size"></div></div>
+              </details>
+              <details class="filter" open>
+                <summary class="filter__head">Sélections <i class="fa-solid fa-chevron-down"></i></summary>
+                <div class="filter__body">
+                  <label class="switch"><input type="checkbox" id="filterNew"><span class="switch__track"><span class="switch__dot"></span></span><span class="switch__label">Nouveautés</span></label>
+                  <label class="switch"><input type="checkbox" id="filterPromo"><span class="switch__track"><span class="switch__dot"></span></span><span class="switch__label">Promotions</span></label>
+                </div>
+              </details>
+              <button class="btn btn--ghost btn--block btn--sm filters__apply" type="button" data-close>Voir les résultats</button>
+            </div>
+          </aside>
+
+          <div class="shop__results">
+            <div class="grid grid--products" id="shopGrid" aria-live="polite"></div>
+            <div class="shop__empty" id="shopEmpty" hidden>
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <h2>Aucune paire ne correspond</h2>
+              <p>Élargissez le prix, retirez une marque ou changez de pointure.</p>
+              <button class="btn btn--dark btn--sm" type="button" data-reset-filters>Réinitialiser</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo logo--light" href="index.html">
+            <span class="logo__mark"><i class="fa-solid fa-shoe-prints"></i></span>
+            <span class="logo__text">Sole<span>Step</span></span>
+          </a>
+          <p>Sneakers et chaussures choisies pour leur allure, leurs matières et leur confort.</p>
+          <div class="footer__socials">
+            <a class="social-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a class="social-btn" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="social-btn" href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div>
+          <h2 class="footer__title">Boutique</h2>
+          <ul class="footer__list">
+            <li><a href="boutique.html">Tous les produits</a></li>
+            <li><a href="nouveautes.html">Nouveautés</a></li>
+            <li><a href="boutique.html?promo=1">Promotions</a></li>
+            <li><a href="collections.html">Collections</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Aide</h2>
+          <ul class="footer__list">
+            <li><a href="contact.html#livraison">Livraison</a></li>
+            <li><a href="contact.html#retours">Retours</a></li>
+            <li><a href="contact.html#faq">FAQ</a></li>
+            <li><a href="contact.html">Nous contacter</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">La maison</h2>
+          <ul class="footer__list">
+            <li><a href="contact.html#apropos">À propos</a></li>
+            <li><a href="contact.html#valeurs">Nos valeurs</a></li>
+            <li><a href="mailto:contact@solestep.fr"><i class="fa-regular fa-envelope"></i> contact@solestep.fr</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span data-year>2026</span> SoleStep — Tous droits réservés.</span>
+        <div class="footer__payments">
+          <i class="fa-brands fa-cc-visa"></i><i class="fa-brands fa-cc-mastercard"></i>
+          <i class="fa-brands fa-cc-paypal"></i><i class="fa-brands fa-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Panier" aria-hidden="true">
+    <div class="drawer__head">
+      <h2>Votre panier</h2>
+      <button class="drawer__close" type="button" data-close aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="drawer__body" id="cartBody"></div>
+    <div class="drawer__foot" id="cartFoot"></div>
+  </aside>
+
+  <!-- MODAL FICHE PRODUIT (?produit=id) -->
+  <div class="product-modal" id="productModal" hidden role="dialog" aria-modal="true" aria-label="Détails du produit">
+    <button class="product-modal__close" type="button" id="productModalClose" aria-label="Fermer">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <div class="product-modal__body" id="productModalBody"></div>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/panier.js"></script>
+  <script src="js/favoris.js"></script>
+  <script src="js/boutique.js"></script>
+</body>
+</html>

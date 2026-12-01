@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos &amp; Contact — SoleStep</title>
+  <meta name="description" content="Notre histoire, nos valeurs et comment nous contacter.">
+  <meta name="theme-color" content="#b8915c">
+  <link rel="icon" type="image/svg+xml" href="images/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__msg"><i class="fa-solid fa-truck-fast"></i> Livraison offerte dès 100 € d'achat</p>
+      <ul class="topbar__list">
+        <li><a href="contact.html#livraison">Livraison &amp; retours</a></li>
+        <li><a href="contact.html#faq">FAQ</a></li>
+        <li><a href="contact.html">Nous contacter</a></li>
+      </ul>
+    </div>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <button class="hamburger" type="button" data-open="nav" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="hamburger__box"><span></span><span></span><span></span></span>
+      </button>
+      <a class="logo" href="index.html"><span class="logo__mark"><i class="fa-solid fa-shoe-prints"></i></span><span class="logo__text">Sole<span>Step</span></span></a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link" href="index.html">Accueil</a></li>
+          <li><a class="main-nav__link" href="boutique.html">Boutique</a></li>
+          <li><a class="main-nav__link" href="nouveautes.html">Nouveautés</a></li>
+          <li><a class="main-nav__link" href="collections.html">Collections</a></li>
+          <li><a class="main-nav__link is-active" href="contact.html" aria-current="page">À propos / Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button class="icon-btn" type="button" aria-label="Rechercher"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button class="icon-btn" type="button" data-open="favoris" aria-label="Favoris"><i class="fa-regular fa-heart"></i><span class="badge-count" id="favCount" hidden>0</span></button>
+        <button class="icon-btn" type="button" data-open="cart" aria-label="Panier"><i class="fa-solid fa-bag-shopping"></i><span class="badge-count" id="cartCount" hidden>0</span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true">
+    <div class="mobile-nav__head">
+      <a class="logo" href="index.html"><span class="logo__mark"><i class="fa-solid fa-shoe-prints"></i></span><span class="logo__text">Sole<span>Step</span></span></a>
+      <button class="mobile-nav__close" type="button" data-close aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="mobile-nav__links">
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="nouveautes.html">Nouveautés</a>
+      <a href="collections.html">Collections</a>
+      <a href="contact.html" class="is-active">À propos / Contact</a>
+    </nav>
+  </div>
+
+  <main id="contenu">
+    <!-- À propos -->
+    <section class="page-hero" id="apropos">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <ol class="breadcrumb__list">
+            <li><a href="index.html">Accueil</a></li>
+            <li><span aria-current="page">À propos &amp; Contact</span></li>
+          </ol>
+        </nav>
+        <div class="page-hero__inner">
+          <div>
+            <span class="eyebrow">La maison SoleStep</span>
+            <h1>Une boutique,<br>un <em>regard</em> sur la sneaker.</h1>
+            <p>Née d'une idée simple : proposer une sélection courte et exigeante, plutôt qu'un catalogue interminable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Valeurs -->
+    <section class="section" id="valeurs">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text">
+            <span class="eyebrow">Nos valeurs</span>
+            <h2>Ce qui nous guide</h2>
+            <p>Trois principes qui orientent chaque paire retenue.</p>
+          </div>
+        </div>
+        <div class="values-grid">
+          <article class="value-card reveal">
+            <span class="value-card__icon"><i class="fa-solid fa-gem"></i></span>
+            <h3>Matières choisies</h3>
+            <p>Cuirs, suèdes et toiles sélectionnés avec soin pour leur durabilité.</p>
+          </article>
+          <article class="value-card reveal" style="--i:1">
+            <span class="value-card__icon"><i class="fa-solid fa-feather"></i></span>
+            <h3>Confort réel</h3>
+            <p>Des modèles testés pour la marche quotidienne, pas seulement pour la vitrine.</p>
+          </article>
+          <article class="value-card reveal" style="--i:2">
+            <span class="value-card__icon"><i class="fa-solid fa-handshake-angle"></i></span>
+            <h3>Conseil humain</h3>
+            <p>Une question de pointure ou d'entretien ? Nous répondons personnellement.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact + coordonnées -->
+    <section class="section section--soft" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-form-wrapper">
+            <header class="contact-block-head">
+              <span class="eyebrow">Écrivez-nous</span>
+              <h2>Votre message</h2>
+              <p>Les champs marqués d'un astérisque (*) sont obligatoires.</p>
+            </header>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contactLastName">Nom *</label>
+                  <input type="text" id="contactLastName" name="lastName" autocomplete="family-name" required>
+                  <p class="form-field__error" id="error-contactLastName" role="alert" hidden></p>
+                </div>
+                <div class="form-field">
+                  <label for="contactFirstName">Prénom *</label>
+                  <input type="text" id="contactFirstName" name="firstName" autocomplete="given-name" required>
+                  <p class="form-field__error" id="error-contactFirstName" role="alert" hidden></p>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contactEmail">E-mail *</label>
+                <input type="email" id="contactEmail" name="email" autocomplete="email" required>
+                <p class="form-field__error" id="error-contactEmail" role="alert" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contactSubject">Sujet *</label>
+                <input type="text" id="contactSubject" name="subject" required>
+                <p class="form-field__error" id="error-contactSubject" role="alert" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contactCategory">Catégorie *</label>
+                <select id="contactCategory" name="category" required>
+                  <option value="">— Choisir —</option>
+                  <option value="commande">Ma commande</option>
+                  <option value="livraison">Livraison</option>
+                  <option value="retour">Retour / échange</option>
+                  <option value="pointure">Pointure &amp; conseil</option>
+                  <option value="autre">Autre</option>
+                </select>
+                <p class="form-field__error" id="error-contactCategory" role="alert" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contactMessage">Message *</label>
+                <textarea id="contactMessage" name="message" rows="7" required></textarea>
+                <p class="form-field__error" id="error-contactMessage" role="alert" hidden></p>
+              </div>
+
+              <div class="form-field form-field--checkbox">
+                <label class="checkbox">
+                  <input type="checkbox" id="contactConsent" name="consent" required>
+                  <span>J'accepte la politique de confidentialité. *</span>
+                </label>
+                <p class="form-field__error" id="error-contactConsent" role="alert" hidden></p>
+              </div>
+
+              <button class="btn btn--dark btn--block" type="submit">
+                Envoyer le message <i class="fa-solid fa-paper-plane"></i>
+              </button>
+
+              <div class="form-success" id="contactSuccess" role="status" aria-live="polite" hidden>
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <strong>Merci, votre message est validé.</strong>
+                  <p>L'envoi réel sera activé dès qu'un service sera connecté. En attendant, écrivez à <a href="mailto:contact@solestep.fr">contact@solestep.fr</a>.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <aside class="contact-aside">
+            <header class="contact-block-head">
+              <span class="eyebrow">Coordonnées</span>
+              <h2>Informations</h2>
+              <p>À compléter avec vos informations réelles.</p>
+            </header>
+
+            <div class="contact-info">
+              <article class="contact-info__card">
+                <span class="contact-info__icon"><i class="fa-solid fa-location-dot"></i></span>
+                <h3>Adresse</h3>
+                <p class="placeholder">À compléter :<br>N° rue<br>Code postal — Ville<br>Pays</p>
+              </article>
+              <article class="contact-info__card">
+                <span class="contact-info__icon"><i class="fa-regular fa-envelope"></i></span>
+                <h3>E-mail</h3>
+                <p><a href="mailto:contact@solestep.fr">contact@solestep.fr</a></p>
+              </article>
+              <article class="contact-info__card">
+                <span class="contact-info__icon"><i class="fa-solid fa-phone"></i></span>
+                <h3>Téléphone</h3>
+                <p class="placeholder">+33 X XX XX XX XX</p>
+              </article>
+              <article class="contact-info__card">
+                <span class="contact-info__icon"><i class="fa-regular fa-clock"></i></span>
+                <h3>Horaires</h3>
+                <p class="placeholder">Lun — Ven : 9h — 18h<br>Sam : 10h — 17h<br>Dim : fermé</p>
+              </article>
+            </div>
+
+            <div class="contact-social">
+              <h3>Suivez la maison</h3>
+              <div class="contact-social__links">
+                <a class="social-btn social-btn--lg" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a class="social-btn social-btn--lg" href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                <a class="social-btn social-btn--lg" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Livraison & retours -->
+    <section class="section" id="livraison">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text">
+            <span class="eyebrow">Informations pratiques</span>
+            <h2>Livraison &amp; retours</h2>
+            <p>Les conditions ci-dessous sont indicatives et doivent être adaptées à votre boutique.</p>
+          </div>
+        </div>
+        <div class="info-grid">
+          <article class="info-card">
+            <h3><i class="fa-solid fa-truck-fast"></i> Livraison</h3>
+            <p>Livraison suivie sous 3 à 5 jours ouvrés. Gratuite dès 100 € d'achat. Numéro de suivi envoyé par e-mail à l'expédition.</p>
+          </article>
+          <article class="info-card" id="retours">
+            <h3><i class="fa-solid fa-rotate-left"></i> Retours</h3>
+            <p>30 jours pour changer d'avis, sans justification. Paires non portées, dans leur emballage d'origine. Frais de retour à votre charge.</p>
+          </article>
+          <article class="info-card">
+            <h3><i class="fa-solid fa-shield-halved"></i> Authenticité</h3>
+            <p>Chaque paire est contrôlée avant expédition. En cas de doute, contactez-nous avant de commander.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--soft" id="faq">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <div class="section-head__text">
+            <span class="eyebrow eyebrow--center">FAQ</span>
+            <h2>Questions fréquentes</h2>
+            <p>Si votre question n'y figure pas, écrivez-nous via le formulaire.</p>
+          </div>
+        </div>
+        <div class="faq">
+          <article class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__trigger" type="button" aria-expanded="false" aria-controls="faq-panel-1">
+                <span>Comment suivre ma commande ?</span>
+                <span class="faq__icon"><i class="fa-solid fa-plus"></i></span>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-1" role="region">
+              <div class="faq__panel-inner">
+                <p>Dès l'expédition, vous recevez un numéro de suivi par e-mail. Pour toute question, contactez-nous en précisant votre numéro de commande.</p>
+              </div>
+            </div>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__trigger" type="button" aria-expanded="false" aria-controls="faq-panel-2">
+                <span>Quels sont les délais de livraison ?</span>
+                <span class="faq__icon"><i class="fa-solid fa-plus"></i></span>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-2" role="region">
+              <div class="faq__panel-inner"><p>Les délais sont indiqués lors de la commande. Ils varient selon le transporteur et la destination.</p></div>
+            </div>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__trigger" type="button" aria-expanded="false" aria-controls="faq-panel-3">
+                <span>Comment effectuer un retour ?</span>
+                <span class="faq__icon"><i class="fa-solid fa-plus"></i></span>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-3" role="region">
+              <div class="faq__panel-inner"><p>Contactez-nous via le formulaire en précisant votre numéro de commande. Nous vous indiquerons la procédure de retour.</p></div>
+            </div>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__trigger" type="button" aria-expanded="false" aria-controls="faq-panel-4">
+                <span>Comment choisir ma pointure ?</span>
+                <span class="faq__icon"><i class="fa-solid fa-plus"></i></span>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-4" role="region">
+              <div class="faq__panel-inner"><p>Mesurez votre pied en fin de journée, debout. Consultez notre <a href="collections.html#pointures">guide des pointures</a>. En cas de doute, prenez la taille au-dessus.</p></div>
+            </div>
+          </article>
+          <article class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__trigger" type="button" aria-expanded="false" aria-controls="faq-panel-5">
+                <span>Comment contacter le service client ?</span>
+                <span class="faq__icon"><i class="fa-solid fa-plus"></i></span>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-5" role="region">
+              <div class="faq__panel-inner"><p>Le plus simple est le formulaire ci-dessus. Vous pouvez aussi écrire à <a href="mailto:contact@solestep.fr">contact@solestep.fr</a>.</p></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo logo--light" href="index.html"><span class="logo__mark"><i class="fa-solid fa-shoe-prints"></i></span><span class="logo__text">Sole<span>Step</span></span></a>
+          <p>Sneakers et chaussures choisies pour leur allure, leurs matières et leur confort.</p>
+          <div class="footer__socials">
+            <a class="social-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a class="social-btn" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="social-btn" href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div>
+          <h2 class="footer__title">Boutique</h2>
+          <ul class="footer__list">
+            <li><a href="boutique.html">Tous les produits</a></li>
+            <li><a href="nouveautes.html">Nouveautés</a></li>
+            <li><a href="boutique.html?promo=1">Promotions</a></li>
+            <li><a href="collections.html">Collections</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Aide</h2>
+          <ul class="footer__list">
+            <li><a href="contact.html#livraison">Livraison</a></li>
+            <li><a href="contact.html#retours">Retours</a></li>
+            <li><a href="contact.html#faq">FAQ</a></li>
+            <li><a href="contact.html">Nous contacter</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">La maison</h2>
+          <ul class="footer__list">
+            <li><a href="contact.html#apropos">À propos</a></li>
+            <li><a href="contact.html#valeurs">Nos valeurs</a></li>
+            <li><a href="mailto:contact@solestep.fr"><i class="fa-regular fa-envelope"></i> contact@solestep.fr</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span data-year>2026</span> SoleStep — Tous droits réservés.</span>
+        <div class="footer__payments">
+          <i class="fa-brands fa-cc-visa"></i><i class="fa-brands fa-cc-mastercard"></i>
+          <i class="fa-brands fa-cc-paypal"></i><i class="fa-brands fa-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Panier" aria-hidden="true">
+    <div class="drawer__head">
+      <h2>Votre panier</h2>
+      <button class="drawer__close" type="button" data-close aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="drawer__body" id="cartBody"></div>
+    <div class="drawer__foot" id="cartFoot"></div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/panier.js"></script>
+  <script src="js/favoris.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

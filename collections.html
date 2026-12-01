@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collections — SoleStep</title>
+  <meta name="description" content="Toutes les collections SoleStep : homme, femme, unisexe, sport, lifestyle, boots, éditions limitées.">
+  <meta name="theme-color" content="#b8915c">
+  <link rel="icon" type="image/svg+xml" href="images/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/collections.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__msg"><i class="fa-solid fa-truck-fast"></i> Livraison offerte dès 100 € d'achat</p>
+      <ul class="topbar__list">
+        <li><a href="contact.html#livraison">Livraison &amp; retours</a></li>
+        <li><a href="contact.html#faq">FAQ</a></li>
+        <li><a href="contact.html">Nous contacter</a></li>
+      </ul>
+    </div>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <button class="hamburger" type="button" data-open="nav" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="hamburger__box"><span></span><span></span><span></span></span>
+      </button>
+      <a class="logo" href="index.html"><span class="logo__mark"><i class="fa-solid fa-shoe-prints"></i></span><span class="logo__text">Sole<span>Step</span></span></a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link" href="index.html">Accueil</a></li>
+          <li><a class="main-nav__link" href="boutique.html">Boutique</a></li>
+          <li><a class="main-nav__link" href="nouveautes.html">Nouveautés</a></li>
+          <li><a class="main-nav__link is-active" href="collections.html" aria-current="page">Collections</a></li>
+          <li><a class="main-nav__link" href="contact.html">À propos / Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button class="icon-btn" type="button" aria-label="Rechercher"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button class="icon-btn" type="button" data-open="favoris" aria-label="Favoris"><i class="fa-regular fa-heart"></i><span class="badge-count" id="favCount" hidden>0</span></button>
+        <button class="icon-btn" type="button" data-open="cart" aria-label="Panier"><i class="fa-solid fa-bag-shopping"></i><span class="badge-count" id="cartCount" hidden>0</span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true">
+    <div class="mobile-nav__head">
+      <a class="logo" href="index.html"><span class="logo__mark"><i class="fa-solid fa-shoe-prints"></i></span><span class="logo__text">Sole<span>Step</span></span></a>
+      <button class="mobile-nav__close" type="button" data-close aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="mobile-nav__links">
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="nouveautes.html">Nouveautés</a>
+      <a href="collections.html" class="is-active">Collections</a>
+      <a href="contact.html">À propos / Contact</a>
+    </nav>
+  </div>
+
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <ol class="breadcrumb__list">
+            <li><a href="index.html">Accueil</a></li>
+            <li><span aria-current="page">Collections</span></li>
+          </ol>
+        </nav>
+        <div class="page-hero__inner">
+          <div>
+            <span class="eyebrow">Nos univers</span>
+            <h1>Les <em>collections</em></h1>
+            <p>Explorez par usage, par style ou par genre. Chaque univers ouvre sur les modèles correspondants.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grille collections -->
+    <section class="section">
+      <div class="container">
+        <div class="collections">
+          <!-- ⚠️ Remplacer les images par vos visuels dans images/collections/ -->
+          <a class="collection-card collection-card--wide reveal" style="--i:0" href="boutique.html?genre=homme">
+            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=1200&h=900&fit=crop" alt="Sneakers homme" loading="lazy" width="1200" height="900">
+            <span class="collection-card__shade"></span>
+            <span class="collection-card__count" data-collection="gender:homme">—</span>
+            <span class="collection-card__content">
+              <span class="collection-card__eyebrow">Pour lui</span>
+              <span class="collection-card__title">Sneakers homme</span>
+              <span class="collection-card__cta">Découvrir <i class="fa-solid fa-arrow-right"></i></span>
+            </span>
+          </a>
+          <a class="collection-card collection-card--wide reveal" style="--i:1" href="boutique.html?genre=femme">
+            <img src="https://images.unsplash.com/photo-1605348532760-1633b2f6c6b4?w=1200&h=900&fit=crop" alt="Sneakers femme" loading="lazy" width="1200" height="900">
+            <span class="collection-card__shade"></span>
+            <span class="collection-card__count" data-collection="gender:femme">—</span>
+            <span class="collection-card__content">
+              <span class="collection-card__eyebrow">Pour elle</span>
+              <span class="collection-card__title">Sneakers femme</span>
+              <span class="collection-card__cta">Découvrir <i class="fa-solid fa-arrow-right"></i></span>
+            </span>
+          </a>
+          <a class="collection-card reveal" style="--i:2" href="boutique.html?genre=unisexe">
+            <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=900&h=900&fit=crop" alt="Sneakers unisexes" loading="lazy" width="900" height="900">
+            <span class="collection-card__shade"></span>
+            <span class="collection-card__count" data-collection="gender:unisexe">—</span>
+            <span class="collection-card__content">
+              <span class="collection-card__eyebrow">Pour tous</span>
+              <span class="collection-card__title">Unisexes</span>
+              <span class="collection-card__cta">Découvrir <i class="fa-solid fa-arrow-right"></i></span>
+            </span>
+          </a>
+          <a class="collection-card reveal" style="--i:3" href="boutique.html?categorie=sport">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900&h=900&fit=crop" alt="Sneakers sport" loading="lazy" width="900" height="900">
+            <span class="collection-card__shade"></span>
+            <span class="collection-card__count" data-collection="category:sport">—</span>
+            <span class="collection-card__content">
+              <span class="collection-card__eyebrow">Performance</span>
+              <span class="collection-card__title">Sneakers sport</span>
+              <span class="collection-card__cta">Découvrir <i class="fa-solid fa-arrow-right"></i></span>
+            </span>
+          </a>
+          <a class="collection-card reveal" style="--i:4" href="boutique.html?categorie=lifestyle">
+            <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=900&h=900&fit=crop" alt="Sneakers lifestyle" loading="lazy" width="900" height="900">
+            <span class="collection-card__shade"></span>
+            <span class="collection-card__count" data-collection="category:lifestyle">—</span>
+            <span class="collection-card__content">
+              <span class="collection-card__eyebrow">Tous les jours</span>
+              <span class="collection-card__title">Lifestyle</span>
+              <span class="collection-card__cta">Découvrir <i class="fa-solid fa-arrow-right"></i></span>
+            </span>
+          </a>
+          <a class="collection-card reveal" style="--i:5" href="boutique.html?categorie=boots">
+            <img src="https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=900&h=900&fit=crop" alt="Boots" loading="lazy" width="900" height="900">
+            <span class="collection-card__shade"></span>
+            <span class="collection-card__count" data-collection="category:boots">—</span>
+            <span class="collection-card__content">
+              <span class="collection-card__eyebrow">Saison froide</span>
+              <span class="collection-card__title">Boots</span>
+              <span class="collection-card__cta">Découvrir <i class="fa-solid fa-arrow-right"></i></span>
+            </span>
+          </a>
+          <a class="collection-card reveal" style="--i:6" href="boutique.html?categorie=edition-limitee">
+            <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=900&h=900&fit=crop" alt="Éditions limitées" loading="lazy" width="900" height="900">
+            <span class="collection-card__shade collection-card__shade--gold"></span>
+            <span class="collection-card__count" data-collection="category:edition-limitee">—</span>
+            <span class="collection-card__content">
+              <span class="collection-card__eyebrow">Pièces rares</span>
+              <span class="collection-card__title">Éditions limitées</span>
+              <span class="collection-card__cta">Découvrir <i class="fa-solid fa-arrow-right"></i></span>
+            </span>
+          </a>
+          <a class="collection-card reveal" style="--i:7" href="boutique.html?promo=1">
+            <img src="https://images.unsplash.com/photo-1605348532760-1633b2f6c6b4?w=900&h=900&fit=crop" alt="Promotions" loading="lazy" width="900" height="900">
+            <span class="collection-card__shade collection-card__shade--gold"></span>
+            <span class="collection-card__count" data-collection="promo">—</span>
+            <span class="collection-card__content">
+              <span class="collection-card__eyebrow">Prix réduits</span>
+              <span class="collection-card__title">Promotions</span>
+              <span class="collection-card__cta">Découvrir <i class="fa-solid fa-arrow-right"></i></span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marques -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <div class="section-head__text">
+            <span class="eyebrow eyebrow--center">Par marque</span>
+            <h2>Les marques de la maison</h2>
+            <p>Cliquez sur une marque pour ne voir que ses modèles.</p>
+          </div>
+        </div>
+        <div class="brand-grid">
+          <a class="brand-card reveal" href="boutique.html?marque=Nike">Nike</a>
+          <a class="brand-card reveal" href="boutique.html?marque=Adidas">Adidas</a>
+          <a class="brand-card reveal" href="boutique.html?marque=New%20Balance">New Balance</a>
+          <a class="brand-card reveal" href="boutique.html?marque=Converse">Converse</a>
+          <a class="brand-card reveal" href="boutique.html?marque=Vans">Vans</a>
+          <a class="brand-card reveal" href="boutique.html?marque=Asics">Asics</a>
+          <a class="brand-card reveal" href="boutique.html?marque=Reebok">Reebok</a>
+          <a class="brand-card reveal" href="boutique.html?marque=Timberland">Timberland</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guide pointures -->
+    <section class="section" id="pointures">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text">
+            <span class="eyebrow">Bien choisir</span>
+            <h2>Guide des pointures</h2>
+            <p>Mesurez votre pied en fin de journée, debout, talon contre un mur. En cas de doute, prenez la taille au-dessus.</p>
+          </div>
+        </div>
+        <div class="size-table">
+          <table>
+            <caption class="sr-only">Correspondances EU / UK / US</caption>
+            <thead><tr><th>EU</th><th>Longueur</th><th>UK</th><th>US</th></tr></thead>
+            <tbody>
+              <tr><th>36</th><td>22,5 cm</td><td>3,5</td><td>4</td></tr>
+              <tr><th>37</th><td>23 cm</td><td>4</td><td>4,5</td></tr>
+              <tr><th>38</th><td>24 cm</td><td>5</td><td>5,5</td></tr>
+              <tr><th>39</th><td>24,5 cm</td><td>6</td><td>6,5</td></tr>
+              <tr><th>40</th><td>25 cm</td><td>6,5</td><td>7</td></tr>
+              <tr><th>41</th><td>26 cm</td><td>7,5</td><td>8</td></tr>
+              <tr><th>42</th><td>26,5 cm</td><td>8</td><td>8,5</td></tr>
+              <tr><th>43</th><td>27,5 cm</td><td>9</td><td>9,5</td></tr>
+              <tr><th>44</th><td>28 cm</td><td>9,5</td><td>10</td></tr>
+              <tr><th>45</th><td>29 cm</td><td>10,5</td><td>11</td></tr>
+              <tr><th>46</th><td>29,5 cm</td><td>11</td><td>12</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo logo--light" href="index.html"><span class="logo__mark"><i class="fa-solid fa-shoe-prints"></i></span><span class="logo__text">Sole<span>Step</span></span></a>
+          <p>Sneakers et chaussures choisies pour leur allure, leurs matières et leur confort.</p>
+          <div class="footer__socials">
+            <a class="social-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a class="social-btn" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="social-btn" href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div>
+          <h2 class="footer__title">Boutique</h2>
+          <ul class="footer__list">
+            <li><a href="boutique.html">Tous les produits</a></li>
+            <li><a href="nouveautes.html">Nouveautés</a></li>
+            <li><a href="boutique.html?promo=1">Promotions</a></li>
+            <li><a href="collections.html">Collections</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Aide</h2>
+          <ul class="footer__list">
+            <li><a href="contact.html#livraison">Livraison</a></li>
+            <li><a href="contact.html#retours">Retours</a></li>
+            <li><a href="contact.html#faq">FAQ</a></li>
+            <li><a href="contact.html">Nous contacter</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">La maison</h2>
+          <ul class="footer__list">
+            <li><a href="contact.html#apropos">À propos</a></li>
+            <li><a href="contact.html#valeurs">Nos valeurs</a></li>
+            <li><a href="mailto:contact@solestep.fr"><i class="fa-regular fa-envelope"></i> contact@solestep.fr</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span data-year>2026</span> SoleStep — Tous droits réservés.</span>
+        <div class="footer__payments">
+          <i class="fa-brands fa-cc-visa"></i><i class="fa-brands fa-cc-mastercard"></i>
+          <i class="fa-brands fa-cc-paypal"></i><i class="fa-brands fa-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Panier" aria-hidden="true">
+    <div class="drawer__head">
+      <h2>Votre panier</h2>
+      <button class="drawer__close" type="button" data-close aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="drawer__body" id="cartBody"></div>
+    <div class="drawer__foot" id="cartFoot"></div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/panier.js"></script>
+  <script src="js/favoris.js"></script>
+  <script src="js/collections.js"></script>
+</body>
+</html>

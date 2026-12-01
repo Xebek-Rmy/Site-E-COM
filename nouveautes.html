@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nouveautés — SoleStep</title>
+  <meta name="description" content="Les dernières sneakers arrivées chez SoleStep.">
+  <meta name="theme-color" content="#b8915c">
+  <link rel="icon" type="image/svg+xml" href="images/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/nouveautes.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p class="topbar__msg"><i class="fa-solid fa-truck-fast"></i> Livraison offerte dès 100 € d'achat</p>
+      <ul class="topbar__list">
+        <li><a href="contact.html#livraison">Livraison &amp; retours</a></li>
+        <li><a href="contact.html#faq">FAQ</a></li>
+        <li><a href="contact.html">Nous contacter</a></li>
+      </ul>
+    </div>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <button class="hamburger" type="button" data-open="nav" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="hamburger__box"><span></span><span></span><span></span></span>
+      </button>
+      <a class="logo" href="index.html"><span class="logo__mark"><i class="fa-solid fa-shoe-prints"></i></span><span class="logo__text">Sole<span>Step</span></span></a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="main-nav__list">
+          <li><a class="main-nav__link" href="index.html">Accueil</a></li>
+          <li><a class="main-nav__link" href="boutique.html">Boutique</a></li>
+          <li><a class="main-nav__link is-active" href="nouveautes.html" aria-current="page">Nouveautés</a></li>
+          <li><a class="main-nav__link" href="collections.html">Collections</a></li>
+          <li><a class="main-nav__link" href="contact.html">À propos / Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <button class="icon-btn" type="button" aria-label="Rechercher"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button class="icon-btn" type="button" data-open="favoris" aria-label="Favoris"><i class="fa-regular fa-heart"></i><span class="badge-count" id="favCount" hidden>0</span></button>
+        <button class="icon-btn" type="button" data-open="cart" aria-label="Panier"><i class="fa-solid fa-bag-shopping"></i><span class="badge-count" id="cartCount" hidden>0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true">
+    <div class="mobile-nav__head">
+      <a class="logo" href="index.html"><span class="logo__mark"><i class="fa-solid fa-shoe-prints"></i></span><span class="logo__text">Sole<span>Step</span></span></a>
+      <button class="mobile-nav__close" type="button" data-close aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="mobile-nav__links">
+      <a href="index.html">Accueil</a>
+      <a href="boutique.html">Boutique</a>
+      <a href="nouveautes.html" class="is-active">Nouveautés</a>
+      <a href="collections.html">Collections</a>
+      <a href="contact.html">À propos / Contact</a>
+    </nav>
+  </div>
+
+  <main id="contenu">
+    <!-- HERO spécifique nouveautés -->
+    <section class="new-hero">
+      <div class="container new-hero__inner">
+        <div class="new-hero__content">
+          <span class="eyebrow reveal">Fraîchement arrivées</span>
+          <h1 class="reveal" style="--i:1">Les <em>nouveautés</em><br>de la saison.</h1>
+          <p class="reveal" style="--i:2">
+            Les dernières paires entrées chez SoleStep. Encore peu de stock :
+            quand elles partent, elles ne reviennent pas toujours.
+          </p>
+          <a class="btn btn--dark reveal" style="--i:3" href="boutique.html">Voir toute la boutique <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="new-hero__badge reveal" style="--i:2">
+          <span class="new-hero__badge-label">Nouveau</span>
+          <span class="new-hero__badge-count" id="newCount">—</span>
+          <span class="new-hero__badge-text">modèles fraîchement arrivés</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grille produits -->
+    <section class="section">
+      <div class="container">
+        <div class="new-grid" id="newGrid"></div>
+      </div>
+    </section>
+
+    <!-- Bandeau conseil -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="newsletter reveal">
+          <div class="newsletter__content">
+            <span class="eyebrow">Ne ratez rien</span>
+            <h2>Chaque nouveauté,<br>en premier.</h2>
+            <p>Recevez les nouvelles arrivées par e-mail — une fois par mois, pas plus.</p>
+          </div>
+          <form class="newsletter__form" data-newsletter novalidate>
+            <div class="newsletter__field">
+              <label class="sr-only" for="newsletterEmail2">Votre e-mail</label>
+              <input type="email" id="newsletterEmail2" placeholder="Votre adresse e-mail" required>
+              <button class="btn btn--dark" type="submit">S'inscrire</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo logo--light" href="index.html"><span class="logo__mark"><i class="fa-solid fa-shoe-prints"></i></span><span class="logo__text">Sole<span>Step</span></span></a>
+          <p>Sneakers et chaussures choisies pour leur allure, leurs matières et leur confort.</p>
+          <div class="footer__socials">
+            <a class="social-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a class="social-btn" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="social-btn" href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div>
+          <h2 class="footer__title">Boutique</h2>
+          <ul class="footer__list">
+            <li><a href="boutique.html">Tous les produits</a></li>
+            <li><a href="nouveautes.html">Nouveautés</a></li>
+            <li><a href="boutique.html?promo=1">Promotions</a></li>
+            <li><a href="collections.html">Collections</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Aide</h2>
+          <ul class="footer__list">
+            <li><a href="contact.html#livraison">Livraison</a></li>
+            <li><a href="contact.html#retours">Retours</a></li>
+            <li><a href="contact.html#faq">FAQ</a></li>
+            <li><a href="contact.html">Nous contacter</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">La maison</h2>
+          <ul class="footer__list">
+            <li><a href="contact.html#apropos">À propos</a></li>
+            <li><a href="contact.html#valeurs">Nos valeurs</a></li>
+            <li><a href="mailto:contact@solestep.fr"><i class="fa-regular fa-envelope"></i> contact@solestep.fr</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span data-year>2026</span> SoleStep — Tous droits réservés.</span>
+        <div class="footer__payments">
+          <i class="fa-brands fa-cc-visa"></i><i class="fa-brands fa-cc-mastercard"></i>
+          <i class="fa-brands fa-cc-paypal"></i><i class="fa-brands fa-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Panier" aria-hidden="true">
+    <div class="drawer__head">
+      <h2>Votre panier</h2>
+      <button class="drawer__close" type="button" data-close aria-label="Fermer"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="drawer__body" id="cartBody"></div>
+    <div class="drawer__foot" id="cartFoot"></div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/panier.js"></script>
+  <script src="js/favoris.js"></script>
+  <script src="js/nouveautes.js"></script>
+</body>
+</html>
